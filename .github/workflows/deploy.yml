@@ -2,7 +2,7 @@ name: Sync and Deploy Twikoo Worker
 
 on:
   schedule:
-    - cron: "0 3 * * *"  # 每天 UTC 03:00 自动检查上游更新并部署
+    - cron: "0 3 * * 2"  # 每周二 UTC 03:00 自动检查上游更新并部署
   workflow_dispatch:
 
 jobs:
